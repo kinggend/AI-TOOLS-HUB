@@ -42,6 +42,56 @@
       "source": "/tools/hour-one",
       "destination": "/category/avatar",
       "permanent": true
+    },
+    {
+      "source": "/tools/relayapp",
+      "destination": "/category/automation",
+      "permanent": true
+    },
+    {
+      "source": "/tools/removebg",
+      "destination": "/category/photo-edit",
+      "permanent": true
+    },
+    {
+      "source": "/tools/arc-search",
+      "destination": "/category/browser-and-search",
+      "permanent": true
+    },
+    {
+      "source": "/tools/google-opal",
+      "destination": "/category/no-code",
+      "permanent": true
+    },
+    {
+      "source": "/tools/devv",
+      "destination": "/category/browser-and-search",
+      "permanent": true
+    },
+    {
+      "source": "/tools/fellou",
+      "destination": "/category/browser-and-search",
+      "permanent": true
+    },
+    {
+      "source": "/tools/alpha3d",
+      "destination": "/category/3d-and-gaming",
+      "permanent": true
+    },
+    {
+      "source": "/tools/gemini-cli",
+      "destination": "/category/coding",
+      "permanent": true
+    },
+    {
+      "source": "/tools/whisk",
+      "destination": "/category/image",
+      "permanent": true
+    },
+    {
+      "source": "/tools/gemini-code-assist",
+      "destination": "/category/coding",
+      "permanent": true
     }
   ]
 }

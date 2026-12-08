@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.20 · 8 Dec 2026
+- Full link check on 8 Dec 2026 (all 1,039 links, failures re-checked). Bot-blocked sites (403/429/challenge) left as they are.
+- Removed 10 shut-down tools, each /tools/ page now 301s to its category (vercel.json): Relay.app (shut down Sep 2026), Remove.bg (moved into Canva 1 Dec 2026), Arc Search (Arc sunset, AI features off 23 Nov 2026), Google Opal (turned down 17 Nov 2026), Devv (closed 25 Nov 2026), Fellou (wound down; domain now redirects to another product), Alpha3D (company bankrupt Oct 2026, site down), Gemini CLI and Gemini Code Assist for individuals (replaced by Google Antigravity), Whisk (folded into Google Flow).
+- Renamed or moved, link fixed: Riffusion (now Google Flow Music, Freemium), Podcastle (now Async), Stable Diffusion Online (now Yeri AI), GPT for Sheets (now Autosheet), Lmarena (now Arena AI), Anthropic Console (now Claude Platform), Afforai (Logically), Phrasee (Jacquard), MarketMuse (now part of Siteimprove), Inciteful (new domain). Rytr is now an AI relationship manager (moved to Productivity). New domains for Microsoft Copilot, Mathos AI, Durable, Relume, Playground, Magnific, Google Stitch, Plus AI, Runway, LTX Studio, Kling AI, WellSaid Labs, Fathom, Notion AI, Mate Translate, IFTTT, Surfer SEO and Spellbook.
+- 23 new tools, pricing checked on each official site: Google Antigravity, SubQ Savant, Mira (Coding); Featurebase, Morrow, Alsona, AlterContacts (Business); OpenPencil (Design); Motn, Wizstar, YouArt, Motionflare (Video); Postproxy, Rankhog, RankSpot, Wellows, Dageno (Marketing); TinyCommand (No-Code); MyClaw (Automation); s.space, finerd split (Productivity); Voice Cursor (Transcription); HiringNow (Resume & Jobs).
+- Counts updated to 1,052 (hero, footers, meta and share text, README, tests). D2C page: Remove.bg and Rytr dropped from its picks. og-image still shows the old count.
+
 ## v3.19 · 8 Nov 2026
 - Big update: 451 new AI tools across all 26 categories (now 1,039). Every new link opened live on 8 Nov 2026 (bot-blocked official sites kept); no duplicate names or domains.
 - Weekly update: 6 new tools. Wanaka Studio (3D & Gaming), Oraku and Videco (Video), Any Video to Text (Transcription), Peach Co-Pilot (Marketing), Tobira Site Agent (Business). Name, pricing and link checked on each official site.

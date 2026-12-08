@@ -39,7 +39,7 @@
     }, { threshold: 0.6 });
     nums.forEach(function (n) { io.observe(n); });
   })();
-  var LINK_CHECK = "8 Nov 2026", INDIA_CHECK = "11 Oct 2026";
+  var LINK_CHECK = "8 Dec 2026", INDIA_CHECK = "11 Oct 2026";
 
   /* ---------- data ---------- */
   var DESC = window.AITH_DESC || {};
@@ -407,8 +407,8 @@
   /* ---------- directory ---------- */
   var PER = innerWidth < 600 ? 12 : 24;
   var JOBS = [
-    ["Product photos", ["Photoroom", "Pebblely", "Claid", "Mokker", "Remove.bg", "Erase.bg", "Picwish", "Clipdrop", "Let's Enhance", "Picsart AI", "Adobe Firefly", "Freepik AI"]],
-    ["Listings & SEO copy", ["Hypotenuse AI", "Rytr", "Anyword", "Writesonic", "Grammarly", "Semrush", "Surfer SEO", "Ahrefs AI"]],
+    ["Product photos", ["Photoroom", "Pebblely", "Claid", "Mokker", "Erase.bg", "Picwish", "Clipdrop", "Let's Enhance", "Picsart AI", "Adobe Firefly", "Freepik AI"]],
+    ["Listings & SEO copy", ["Hypotenuse AI", "Anyword", "Writesonic", "Grammarly", "Semrush", "Surfer SEO", "Ahrefs AI"]],
     ["WhatsApp marketing", ["AiSensy", "Interakt", "Wati", "Gallabox", "LimeChat", "Brevo"]],
     ["Ad creatives", ["AdCreative.ai", "Canva", "Predis.ai", "Creatify", "Arcads", "Pencil", "Adobe Express", "Simplified", "Microsoft Designer", "VistaCreate", "Kittl"]],
     ["GST & invoicing", ["Zoho Books", "Clear", "TallyPrime", "myBillBook", "Swipe"]],
